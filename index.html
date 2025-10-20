@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Francisco Passarelli - Currículum</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Francisco Passarelli</h1>
+    <button id="theme-toggle">🌞 Modo Día</button>
+  </header>
+
+  <main>
+    <!-- PERFIL -->
+    <section class="contenedor perfil">
+      <img 
+        src="https://media.licdn.com/dms/image/v2/D4D03AQGzhb3Kvs6SOw/profile-displayphoto-shrink_400_400/B4DZUggATKG4Ag-/0/1740007016224?e=1762387200&v=beta&t=hVlN0m_ZiL0LMgDQFUW_-eNrCUj6iQuf084CL4AnQQg" 
+        alt="Foto de perfil" 
+        class="foto-perfil">
+      <div class="info-personal">
+        <h2>Sobre mí</h2>
+        <p>
+          Soy <strong>Desarrollador Full Stack</strong> apasionado por crear experiencias digitales 
+          excepcionales con tecnologías modernas. Me especializo en el desarrollo de aplicaciones 
+          escalables y eficientes, aplicando buenas prácticas de diseño y arquitectura web.
+        </p>
+
+        <button id="btn-contacto" class="btn-contacto">Contacto</button>
+      </div>
+    </section>
+<!-- EXPERIENCIA -->
+<section class="contenedor experiencia">
+  <h2>Experiencia</h2>
+
+  <article class="card experiencia-item">
+    <img 
+      src="https://devfran.vercel.app/ssysctech.jpg" 
+      alt="Logo" 
+      class="logo-experiencia">
+    <div class="experiencia-info">
+      <h3>Desarrollador de Software - Ssysctech</h3>
+      <p>
+        Software Developer en Ssysctech, donde participé en el desarrollo de aplicaciones web con angular.
+      </p>
+    </div>
+  </article>
+
+  <article class="card experiencia-item">
+    <img 
+      src="https://devfran.vercel.app/enred.jpg" 
+      alt="Logo" 
+      class="logo-experiencia">
+    <div class="experiencia-info">
+      <h3>En red consultora - Fullstack Developer</h3>
+      <p>
+     •
+Colaboro como Desarrollador en En red Consultora, una agencia especializada en comunicación digital y desarrollo web. Me encargo de:
+•
+Desarrollar sitios web desde cero según requerimientos del cliente.
+•
+Creación de softwares, sistemas, interfaces modernas usando Tecnologías como React.js, Next.js, TypeScript, MongoDB, Tailwind.(u otras herramientas según proyecto).
+•
+Participación en el proceso de subida y despliegue de proyectos, utilizando herramientas como Git y flujos de trabajo con CI/CD, asegurando la correcta conexión con las bases de datos y el funcionamiento estable en producción.
+      </p>
+    </div>
+  </article>
+</section>
+
+
+    <!-- FORMACIÓN -->
+    <section class="contenedor formacion">
+      <h2>Formación</h2>
+      <ul>
+        <li><strong>Curso Backend con Node.js</strong> - Coderhouse (2024)</li>
+        <li><strong>Desarrollo Frontend con React y Next.js</strong> - (2023)</li>
+        <li><strong>Tecnicatura en tecnologías Web</strong> - UNO (En curso)</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Francisco Passarelli - Programación Web 1</p>
+  </footer>
+
+  <!-- MODAL -->
+  <div id="modal-contacto" class="modal">
+    <div class="modal-content">
+      <span class="cerrar">&times;</span>
+      <h2>Contacto</h2>
+      <p>Podés escribirme a:</p>
+      <p><strong>franciscopassarelli7@gmail.com</strong></p>
+      <p><strong>O 1154661930</strong></p>
+      <button id="cerrar-btn">Cerrar</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
